@@ -1,0 +1,74 @@
+.profile-screen-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--background);
+}
+
+.profile-header {
+  padding: 18px 20px;
+  background-color: white;
+  margin-bottom: 24px;
+}
+
+.profile-title {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.profile-content {
+  padding: 0 20px;
+}
+
+.profile-user-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.profile-avatar-container {
+  position: relative;
+  margin-right: 20px;
+}
+
+.profile-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-camera-icon {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  background-color: var(--primary-purple);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid white;
+}
+
+.profile-name {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.profile-email {
+  font-size: 14px;
+  color: var(--text-dark);
+  opacity: 0.8;
+}
+
+.profile-description {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-dark);
+  border-top: 1px dashed var(--inactive);
+  padding-top: 24px;
+  opacity: 0.8;
+}

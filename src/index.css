@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500&display=swap');
+
+:root {
+  --primary-purple: #6C25FF;
+  --secondary-purple: #6c25ff4b;
+  --background: #F7F8F9;
+  --text-dark: #1D2226;
+  --text-light: #FFFFFF;
+  --inactive: #CBCBCB;
+  --error: #DD4A3D;
+  
+  --font-family: 'Rubik', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background);
+  color: var(--text-dark);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  max-width: 375px; /* Mobile viewport size */
+  height: 100vh;
+  max-height: 812px;
+  background-color: var(--background);
+  position: relative;
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 375px) {
+  #root {
+    box-shadow: none;
+    height: 100dvh;
+    max-height: none;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 500; /* Medium */
+}
+
+/* Base utility padding for screens */
+.screen-container {
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}

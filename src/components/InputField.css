@@ -1,0 +1,41 @@
+.input-wrapper {
+  position: relative;
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.input-label {
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  background-color: var(--background);
+  padding: 0 4px;
+  color: var(--primary-purple);
+  font-size: 13px;
+  font-weight: 400;
+  z-index: 1;
+}
+
+.required-star {
+  color: var(--error);
+}
+
+.input-field {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--inactive);
+  border-radius: 6px;
+  background-color: transparent;
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: var(--text-dark);
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: var(--primary-purple);
+}
+
+.input-field::placeholder {
+  color: var(--inactive);
+}

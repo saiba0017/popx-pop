@@ -1,0 +1,30 @@
+.landing-screen {
+  justify-content: space-between;
+}
+
+.landing-content {
+  margin-top: auto;
+  margin-bottom: 30px;
+}
+
+.landing-title {
+  font-size: 28px;
+  margin-bottom: 12px;
+  color: var(--text-dark);
+}
+
+.landing-subtitle {
+  font-size: 18px;
+  line-height: 1.4;
+  color: var(--text-dark);
+  opacity: 0.6;
+}
+
+.landing-buttons {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.mb-4 {
+  margin-bottom: 12px;
+}

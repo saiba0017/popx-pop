@@ -1,0 +1,32 @@
+.popx-btn {
+  width: 100%;
+  padding: 15px;
+  border-radius: 6px;
+  border: none;
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  text-align: center;
+}
+
+.popx-btn:active {
+  opacity: 0.8;
+}
+
+.popx-btn-primary {
+  background-color: var(--primary-purple);
+  color: var(--text-light);
+}
+
+.popx-btn-secondary {
+  background-color: var(--secondary-purple);
+  color: var(--text-dark);
+}
+
+.popx-btn-disabled, .popx-btn:disabled {
+  background-color: var(--inactive);
+  color: var(--text-light);
+  cursor: not-allowed;
+}

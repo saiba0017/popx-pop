@@ -1,0 +1,16 @@
+.screen-title {
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+
+.screen-subtitle {
+  font-size: 18px;
+  opacity: 0.6;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+}
